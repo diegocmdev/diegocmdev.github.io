@@ -96,12 +96,6 @@
   .shift h2{margin-bottom:1.2rem}
   .shift p{color:var(--dust)}
   .shift p strong{color:var(--starlight);font-weight:600}
-  .split{margin:0;position:relative;aspect-ratio:16/10;border-radius:6px;overflow:hidden;box-shadow:0 30px 80px rgba(0,0,0,.55)}
-  .split img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
-  .split .b{clip-path:polygon(62% 0,100% 0,100% 100%,38% 100%)}
-  .split .seam{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;filter:drop-shadow(0 0 6px rgba(57,225,239,.9))}
-  .split figcaption{position:absolute;bottom:.8rem;font-size:.85rem;font-weight:600;padding:.25rem .6rem;background:rgba(8,10,23,.75);border-radius:3px}
-  .split .ca{left:.8rem}.split .cb{right:.8rem}
 
   /* ---------- Descent ---------- */
   .descent{background:linear-gradient(to bottom, var(--abyss) 0%, #0B0E22 30%, #06070F 100%)}
@@ -264,6 +258,8 @@
     .tagline,.actions{transition:none}
   }
 </style>
+<link rel="stylesheet" href="/assets/pe-coverage.css">
+<link rel="stylesheet" href="/assets/pe-compare.css">
 
 <!-- SEO metadata -->
 <meta property="og:type" content="website">
@@ -340,6 +336,7 @@
       <a href="#trailer">Trailer</a>
       <a href="#squadron">Squadron</a>
       <a href="#studio">Studio</a>
+      <a href="#press" class="pe-press-nav">Press</a>
       <a href="#contact">Contact</a>
       <details class="lang"><summary aria-label="Language: English"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"/></svg><span>EN</span></summary><ul><li><a href="/" hreflang="en" lang="en" aria-current="true">English</a></li><li><a href="/es/" hreflang="es" lang="es">Español</a></li><li><a href="/fr/" hreflang="fr" lang="fr">Français</a></li><li><a href="/de/" hreflang="de" lang="de">Deutsch</a></li><li><a href="/pt-br/" hreflang="pt-BR" lang="pt-BR">Português (Brasil)</a></li><li><a href="/ru/" hreflang="ru" lang="ru">Русский</a></li><li><a href="/ja/" hreflang="ja" lang="ja">日本語</a></li><li><a href="/zh-cn/" hreflang="zh-Hans" lang="zh-Hans">简体中文</a></li></ul></details>
       <a class="sol" href="/sheep-or-lead/" title="Sheep or Lead, our game for Android"><img src="/assets/sheep-icon-96.png" width="96" height="96" alt=""><span>Sheep or Lead</span></a>
@@ -389,12 +386,17 @@
         <p><strong>Side-scrolling one moment, top-down the next.</strong> Energy tunnels fold the camera in the middle of a fight, so a single stage can play like several different games.</p>
         <p>Read the bullet patterns, roll through enemies, dodge at the last second and keep your laser from overheating. Then the world turns ninety degrees.</p>
       </div>
-      <figure class="split">
-        <img src="/assets/orion.jpg" width="1600" height="900" alt="Side-scrolling combat above the clouds of the Orion Sector">
-        <img class="b" src="/assets/topdown.jpg" width="1600" height="900" alt="The same stage seen from above, in top-down view">
-        <svg class="seam" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true"><line x1="62" y1="0" x2="38" y2="100" stroke="#39E1EF" stroke-width="3" vector-effect="non-scaling-stroke"/></svg>
-        <figcaption class="ca">Side view</figcaption>
-        <figcaption class="cb">Top-down</figcaption>
+      <figure class="pe-compare" data-pe-compare>
+        <div class="pe-compare-stage">
+          <img class="pe-compare-a" src="/assets/orion.jpg" width="1600" height="900" loading="lazy" draggable="false" alt="Side view">
+          <img class="pe-compare-b" src="/assets/topdown.jpg" width="1600" height="900" loading="lazy" draggable="false" alt="Top-down">
+          <span class="pe-compare-seam" aria-hidden="true"></span>
+          <span class="pe-compare-label pe-compare-left" aria-hidden="true">Side view</span>
+          <span class="pe-compare-label pe-compare-right" aria-hidden="true">Top-down</span>
+          <span class="pe-compare-handle" aria-hidden="true"><svg viewBox="0 0 32 20" fill="none"><path d="M10 4 4 10l6 6M22 4l6 6-6 6" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+          <input class="pe-compare-range" type="range" min="0" max="100" step="1" value="50" aria-label="Compare side view and top-down view" aria-describedby="compare-hint" hidden>
+        </div>
+        <figcaption class="pe-compare-hint" id="compare-hint" hidden><span aria-hidden="true">↔</span> Drag the line to compare both views</figcaption>
       </figure>
     </div>
   </section>
@@ -530,6 +532,24 @@
     </div>
   </section>
 
+  <section class="pe-coverage" id="press" aria-labelledby="press-title">
+    <div class="wrap">
+      <h2 id="press-title">Press &amp; Media</h2>
+      <article class="pe-coverage-card">
+        <div class="pe-coverage-brand"><img src="/assets/arsaplay-logo-claro.svg" width="469" height="120" loading="lazy" alt="ArsaPlay"></div>
+        <div class="pe-coverage-content">
+          <p class="pe-coverage-meta"><time datetime="2026-12-11">11 Dec 2026</time> <span aria-hidden="true">·</span> In Spanish</p>
+          <h3>Developer interview · AITHERAXIS: KATABASIS</h3>
+          <p class="pe-coverage-description">Diego Ceballos talks about the origins of PE Studio, the inspirations behind AITHERAXIS: KATABASIS, solo development and the SQUADRON multiplayer mode.</p>
+          <div class="pe-coverage-links">
+            <a href="https://arsaplay.com/es/juegos/aitheraxis-katabasis/noticias/diego-ceballos-aitheraxis-katabasis-matamarcianos-en-solitario/" target="_blank" rel="noopener noreferrer" hreflang="es">Read interview <span aria-hidden="true">↗</span></a>
+            <a href="https://arsaplay.com/es/juegos/aitheraxis-katabasis/" target="_blank" rel="noopener noreferrer" hreflang="es">Game profile <span aria-hidden="true">↗</span></a>
+          </div>
+        </div>
+      </article>
+    </div>
+  </section>
+
   <section class="contact" id="contact" aria-labelledby="contact-title">
     <div class="wrap">
       <h2 id="contact-title">Get in touch</h2>
@@ -543,7 +563,7 @@
   <div class="wrap">
     <div class="foot-brand"><img src="/assets/pestudio-monogram-white.svg" width="685" height="444" alt="" aria-hidden="true"><p>© 2026 PE Studio · Diego Ceballos · Spain</p></div>
     <p>AITHERAXIS: KATABASIS is in development. Images and footage are work in progress.</p>
-    <p class="foot-links"><a href="/press/">Press kit</a> · <a href="https://www.youtube.com/channel/UCOwWNNJ8mhLyxfcfFckn04A" target="_blank" rel="noopener">YouTube</a> · <a href="/sheep-or-lead/">Sheep or Lead</a> · <a href="/sheep-or-lead/privacy/">Sheep or Lead privacy policy</a></p>
+    <p class="foot-links"><a href="#press">Press</a> · <a href="/press/">Press kit</a> · <a href="https://www.youtube.com/channel/UCOwWNNJ8mhLyxfcfFckn04A" target="_blank" rel="noopener">YouTube</a> · <a href="/sheep-or-lead/">Sheep or Lead</a> · <a href="/sheep-or-lead/privacy/">Sheep or Lead privacy policy</a></p>
       <p class="pe-privacy-links"><a href="/privacy/">Website privacy &amp; cookies</a> · <button type="button" class="pe-cookie-settings" data-pe-cookie-settings hidden>Cookie settings</button></p>
 </div>
 </footer>
@@ -587,6 +607,7 @@ document.addEventListener('click',function(e){if(d.open&&!d.contains(e.target))d
 document.addEventListener('keydown',function(e){if(e.key==='Escape'&&d.open){d.open=false;d.querySelector('summary').focus();}});})();
 </script>
 
+<script src="/assets/pe-compare.js" defer></script>
 <script src="/assets/pe-privacy.js" defer></script>
 </body>
 </html>

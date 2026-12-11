@@ -72,6 +72,7 @@
   @media (max-width:520px){.top nav > a{display:none} .shots,.logos{grid-template-columns:1fr} .btn-ghost{margin:.6rem 0 0}}
   @media (prefers-reduced-motion:reduce){.shots img{transition:none}}
 </style>
+<link rel="stylesheet" href="/assets/pe-coverage.css">
 
 <!-- SEO metadata -->
 <meta property="og:type" content="website">
@@ -140,7 +141,7 @@
   <div class="wrap">
     <a href="/" aria-label="PE Studio, home"><img src="/assets/pestudio-logo-white.svg" width="1952" height="444" alt="PE Studio"></a>
     <nav aria-label="Press kit">
-      <a href="#facts">Facts</a><a href="#media">Media</a><a href="#logos">Logos</a><a href="#contact">Contact</a><span class="lang-mini"><a class="" href="/press/" hreflang="en" lang="en" aria-current="true">EN</a><a class="" href="/press/es/" hreflang="es" lang="es">ES</a></span>
+      <a href="#facts">Facts</a><a href="#media">Media</a><a href="#logos">Logos</a><a href="#coverage" class="pe-press-nav">Coverage</a><a href="#contact">Contact</a><span class="lang-mini"><a class="" href="/press/" hreflang="en" lang="en" aria-current="true">EN</a><a class="" href="/press/es/" hreflang="es" lang="es">ES</a></span>
     </nav>
   </div>
 </header>
@@ -225,6 +226,24 @@
     </div>
   </section>
 
+  <section id="coverage" class="pe-coverage" aria-labelledby="coverage-title">
+    <div class="wrap">
+      <h2 id="coverage-title">Media coverage</h2>
+      <article class="pe-coverage-card">
+        <div class="pe-coverage-brand"><img src="/assets/arsaplay-logo-claro.svg" width="469" height="120" loading="lazy" alt="ArsaPlay"></div>
+        <div class="pe-coverage-content">
+          <p class="pe-coverage-meta"><time datetime="2026-12-11">11 Dec 2026</time> <span aria-hidden="true">·</span> In Spanish</p>
+          <h3>Developer interview · AITHERAXIS: KATABASIS</h3>
+          <p class="pe-coverage-description">Diego Ceballos talks about the origins of PE Studio, the inspirations behind AITHERAXIS: KATABASIS, solo development and the SQUADRON multiplayer mode.</p>
+          <div class="pe-coverage-links">
+            <a href="https://arsaplay.com/es/juegos/aitheraxis-katabasis/noticias/diego-ceballos-aitheraxis-katabasis-matamarcianos-en-solitario/" target="_blank" rel="noopener noreferrer" hreflang="es">Read interview <span aria-hidden="true">↗</span></a>
+            <a href="https://arsaplay.com/es/juegos/aitheraxis-katabasis/" target="_blank" rel="noopener noreferrer" hreflang="es">Game profile <span aria-hidden="true">↗</span></a>
+          </div>
+        </div>
+      </article>
+    </div>
+  </section>
+
   <section id="contact">
     <div class="wrap">
       <h2>Contact</h2>
@@ -236,7 +255,7 @@
 <footer>
   <div class="wrap">
     <p>© 2026 PE Studio · Spain</p>
-    <p><a href="/">pestudio.eu</a></p>
+    <p><a href="#coverage">Coverage</a> · <a href="/">pestudio.eu</a></p>
       <p class="pe-privacy-links"><a href="/privacy/">Website privacy &amp; cookies</a> · <button type="button" class="pe-cookie-settings" data-pe-cookie-settings hidden>Cookie settings</button></p>
 </div>
 </footer>

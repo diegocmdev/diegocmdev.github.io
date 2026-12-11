@@ -1,0 +1,28 @@
+/* Perspective comparison: both source frames share their original 16:9 canvas. */
+.pe-compare{margin:0;min-width:0;--pe-position:50%;--pe-cyan:var(--axis,#39e1ef)}
+.pe-compare-stage{position:relative;isolation:isolate;aspect-ratio:16/9;overflow:hidden;border-radius:6px;background:#080a17;box-shadow:0 20px 60px rgba(0,0,0,.4)}
+.pe-compare-stage img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;pointer-events:none;user-select:none;-webkit-user-drag:none}
+.pe-compare-b{clip-path:inset(0 0 0 var(--pe-position))}
+.pe-compare-seam{position:absolute;z-index:1;top:0;bottom:0;left:var(--pe-position);width:3px;transform:translateX(-50%);background:var(--pe-cyan);box-shadow:0 0 12px var(--pe-cyan);pointer-events:none}
+.pe-compare-label{position:absolute;z-index:2;bottom:.65rem;max-width:45%;padding:.2rem .55rem;background:rgba(8,10,23,.88);border-radius:3px;color:#e6f2f7;font-size:clamp(.65rem,1.3vw,.85rem);font-weight:600;pointer-events:none;transition:opacity .15s}
+.pe-compare-left{left:.65rem}.pe-compare-right{right:.65rem}
+.pe-compare-handle{display:none;position:absolute;z-index:3;top:50%;left:clamp(23px,var(--pe-position),calc(100% - 23px));transform:translate(-50%,-50%);width:46px;height:46px;border:2px solid var(--pe-cyan);border-radius:50%;background:#0b1528;color:var(--pe-cyan);box-shadow:0 0 18px rgba(57,225,239,.5);place-items:center;pointer-events:none;transition:box-shadow .2s,background .2s}
+.pe-compare-handle svg{width:30px;height:20px;display:block}
+.pe-compare-range{position:absolute;z-index:4;inset:0;width:100%;height:100%;margin:0;opacity:0;cursor:ew-resize;touch-action:pan-y;appearance:none;-webkit-appearance:none;background:transparent}
+.pe-compare-range::-webkit-slider-thumb{appearance:none;-webkit-appearance:none;width:1px;height:44px;background:transparent;border:0}
+.pe-compare-range::-moz-range-thumb{width:1px;height:44px;background:transparent;border:0}
+.pe-compare-range[hidden],.pe-compare-hint[hidden]{display:none}
+.pe-compare.is-ready .pe-compare-handle{display:grid}
+.pe-compare-hint{margin:.65rem 0 0;color:var(--dust,#97a3bf);font-size:.85rem;text-align:center;line-height:1.45}
+.pe-compare-hint span{color:var(--pe-cyan);font-size:1.2em;margin-right:.35em;display:inline-block}
+.pe-compare.is-ready .pe-compare-stage:focus-within{outline:2px solid var(--pe-cyan);outline-offset:4px}
+.pe-compare.is-ready .pe-compare-stage:focus-within .pe-compare-handle,.pe-compare.is-dragging .pe-compare-handle{background:#153348;box-shadow:0 0 0 5px rgba(57,225,239,.2),0 0 24px rgba(57,225,239,.6)}
+.pe-compare.is-dragging .pe-compare-range{cursor:grabbing}
+.pe-compare.hide-left .pe-compare-left,.pe-compare.hide-right .pe-compare-right,.pe-compare.at-edge .pe-compare-seam{opacity:0}
+@media (hover:hover) and (pointer:fine){
+ .pe-compare.is-ready:hover .pe-compare-handle{background:#153348;box-shadow:0 0 0 6px rgba(57,225,239,.16),0 0 24px rgba(57,225,239,.65)}
+ .pe-compare.is-ready:not(.is-dragging):hover .pe-compare-handle svg{animation:pe-compare-nudge .8s ease-in-out 2}
+ .pe-compare.is-ready:hover .pe-compare-hint{color:var(--pe-cyan)}
+}
+@keyframes pe-compare-nudge{0%,100%{transform:translateX(0)}25%{transform:translateX(-3px)}75%{transform:translateX(3px)}}
+@media(prefers-reduced-motion:reduce){.pe-compare *, .pe-compare *::before,.pe-compare *::after{animation:none!important;transition:none!important}}

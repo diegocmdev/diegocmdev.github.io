@@ -96,12 +96,6 @@
   .shift h2{margin-bottom:1.2rem}
   .shift p{color:var(--dust)}
   .shift p strong{color:var(--starlight);font-weight:600}
-  .split{margin:0;position:relative;aspect-ratio:16/10;border-radius:6px;overflow:hidden;box-shadow:0 30px 80px rgba(0,0,0,.55)}
-  .split img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
-  .split .b{clip-path:polygon(62% 0,100% 0,100% 100%,38% 100%)}
-  .split .seam{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;filter:drop-shadow(0 0 6px rgba(57,225,239,.9))}
-  .split figcaption{position:absolute;bottom:.8rem;font-size:.85rem;font-weight:600;padding:.25rem .6rem;background:rgba(8,10,23,.75);border-radius:3px}
-  .split .ca{left:.8rem}.split .cb{right:.8rem}
 
   /* ---------- Descent ---------- */
   .descent{background:linear-gradient(to bottom, var(--abyss) 0%, #0B0E22 30%, #06070F 100%)}
@@ -264,6 +258,8 @@
     .tagline,.actions{transition:none}
   }
 </style>
+<link rel="stylesheet" href="/assets/pe-coverage.css">
+<link rel="stylesheet" href="/assets/pe-compare.css">
 <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@400;700&display=swap" rel="stylesheet">
 <style>:root{--display:"Noto Sans SC",system-ui,sans-serif;--body:"Noto Sans SC",system-ui,sans-serif}</style>
 
@@ -342,6 +338,7 @@
       <a href="#trailer">预告片</a>
       <a href="#squadron">Squadron</a>
       <a href="#studio">工作室</a>
+      <a href="#press" class="pe-press-nav">媒体</a>
       <a href="#contact">联系</a>
       <details class="lang"><summary aria-label="Language: 简体中文"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"/></svg><span>中文</span></summary><ul><li><a href="/" hreflang="en" lang="en">English</a></li><li><a href="/es/" hreflang="es" lang="es">Español</a></li><li><a href="/fr/" hreflang="fr" lang="fr">Français</a></li><li><a href="/de/" hreflang="de" lang="de">Deutsch</a></li><li><a href="/pt-br/" hreflang="pt-BR" lang="pt-BR">Português (Brasil)</a></li><li><a href="/ru/" hreflang="ru" lang="ru">Русский</a></li><li><a href="/ja/" hreflang="ja" lang="ja">日本語</a></li><li><a href="/zh-cn/" hreflang="zh-Hans" lang="zh-Hans" aria-current="true">简体中文</a></li></ul></details>
       <a class="sol" href="/sheep-or-lead/" title="Sheep or Lead，我们的 Android 游戏"><img src="/assets/sheep-icon-96.png" width="96" height="96" alt=""><span>Sheep or Lead</span></a>
@@ -391,12 +388,17 @@
         <p><strong>前一刻还是横向卷轴，下一刻就变成俯视视角。</strong> 能量隧道会在战斗中翻转镜头，让一个关卡玩起来像好几款不同的游戏。</p>
         <p>读懂弹幕规律，翻滚穿过敌人，在最后一秒闪避，别让激光过热。然后，整个世界旋转九十度。</p>
       </div>
-      <figure class="split">
-        <img src="/assets/orion.jpg" width="1600" height="900" alt="Side-scrolling combat above the clouds of the Orion Sector">
-        <img class="b" src="/assets/topdown.jpg" width="1600" height="900" alt="The same stage seen from above, in top-down view">
-        <svg class="seam" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true"><line x1="62" y1="0" x2="38" y2="100" stroke="#39E1EF" stroke-width="3" vector-effect="non-scaling-stroke"/></svg>
-        <figcaption class="ca">横向视角</figcaption>
-        <figcaption class="cb">俯视视角</figcaption>
+      <figure class="pe-compare" data-pe-compare>
+        <div class="pe-compare-stage">
+          <img class="pe-compare-a" src="/assets/orion.jpg" width="1600" height="900" loading="lazy" draggable="false" alt="横向视角">
+          <img class="pe-compare-b" src="/assets/topdown.jpg" width="1600" height="900" loading="lazy" draggable="false" alt="俯视视角">
+          <span class="pe-compare-seam" aria-hidden="true"></span>
+          <span class="pe-compare-label pe-compare-left" aria-hidden="true">横向视角</span>
+          <span class="pe-compare-label pe-compare-right" aria-hidden="true">俯视视角</span>
+          <span class="pe-compare-handle" aria-hidden="true"><svg viewBox="0 0 32 20" fill="none"><path d="M10 4 4 10l6 6M22 4l6 6-6 6" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+          <input class="pe-compare-range" type="range" min="0" max="100" step="1" value="50" aria-label="比较横向视角和俯视视角" aria-describedby="compare-hint" hidden>
+        </div>
+        <figcaption class="pe-compare-hint" id="compare-hint" hidden><span aria-hidden="true">↔</span> 拖动分隔线，比较两种视角</figcaption>
       </figure>
     </div>
   </section>
@@ -532,6 +534,24 @@
     </div>
   </section>
 
+  <section class="pe-coverage" id="press" aria-labelledby="press-title">
+    <div class="wrap">
+      <h2 id="press-title">新闻与媒体</h2>
+      <article class="pe-coverage-card">
+        <div class="pe-coverage-brand"><img src="/assets/arsaplay-logo-claro.svg" width="469" height="120" loading="lazy" alt="ArsaPlay"></div>
+        <div class="pe-coverage-content">
+          <p class="pe-coverage-meta"><time datetime="2026-12-11">2026年12月11日</time> <span aria-hidden="true">·</span> 西班牙语</p>
+          <h3>开发者访谈 · AITHERAXIS: KATABASIS</h3>
+          <p class="pe-coverage-description">Diego Ceballos 谈及 PE Studio 的创立、AITHERAXIS: KATABASIS 的灵感来源、独立开发过程以及 SQUADRON 多人模式。</p>
+          <div class="pe-coverage-links">
+            <a href="https://arsaplay.com/es/juegos/aitheraxis-katabasis/noticias/diego-ceballos-aitheraxis-katabasis-matamarcianos-en-solitario/" target="_blank" rel="noopener noreferrer" hreflang="es">阅读访谈 <span aria-hidden="true">↗</span></a>
+            <a href="https://arsaplay.com/es/juegos/aitheraxis-katabasis/" target="_blank" rel="noopener noreferrer" hreflang="es">游戏资料 <span aria-hidden="true">↗</span></a>
+          </div>
+        </div>
+      </article>
+    </div>
+  </section>
+
   <section class="contact" id="contact" aria-labelledby="contact-title">
     <div class="wrap">
       <h2 id="contact-title">联系我们</h2>
@@ -545,7 +565,7 @@
   <div class="wrap">
     <div class="foot-brand"><img src="/assets/pestudio-monogram-white.svg" width="685" height="444" alt="" aria-hidden="true"><p>© 2026 PE Studio · Diego Ceballos · Spain</p></div>
     <p>《AITHERAXIS: KATABASIS》正在开发中。图片和视频均为开发中内容。</p>
-    <p class="foot-links"><a href="/press/">媒体资料包</a> · <a href="https://www.youtube.com/channel/UCOwWNNJ8mhLyxfcfFckn04A" target="_blank" rel="noopener">YouTube</a> · <a href="/sheep-or-lead/">Sheep or Lead</a> · <a href="/sheep-or-lead/privacy/">Sheep or Lead 隐私政策</a></p>
+    <p class="foot-links"><a href="#press">媒体</a> · <a href="/press/">媒体资料包</a> · <a href="https://www.youtube.com/channel/UCOwWNNJ8mhLyxfcfFckn04A" target="_blank" rel="noopener">YouTube</a> · <a href="/sheep-or-lead/">Sheep or Lead</a> · <a href="/sheep-or-lead/privacy/">Sheep or Lead 隐私政策</a></p>
       <p class="pe-privacy-links"><a href="/privacy/zh-cn/">网站隐私与 Cookie</a> · <button type="button" class="pe-cookie-settings" data-pe-cookie-settings hidden>Cookie 设置</button></p>
 </div>
 </footer>
@@ -589,6 +609,7 @@ document.addEventListener('click',function(e){if(d.open&&!d.contains(e.target))d
 document.addEventListener('keydown',function(e){if(e.key==='Escape'&&d.open){d.open=false;d.querySelector('summary').focus();}});})();
 </script>
 
+<script src="/assets/pe-compare.js" defer></script>
 <script src="/assets/pe-privacy.js" defer></script>
 </body>
 </html>
