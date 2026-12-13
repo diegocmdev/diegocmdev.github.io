@@ -15,3 +15,11 @@
 @media(min-width:521px) and (max-width:1150px){.top .wrap{gap:1rem;flex-wrap:wrap}.top nav{flex-wrap:wrap;gap:.6rem 1rem}.top nav a.pe-press-nav{white-space:nowrap}}
 @media(max-width:620px){.pe-coverage-card{grid-template-columns:1fr}.pe-coverage-brand{min-height:90px}.pe-coverage-brand img{max-width:240px}}
 @media(prefers-reduced-motion:reduce){.pe-coverage-links a{transition:none}}
+
+/* Official ArsaPlay interview badge, linked directly to the editorial article. */
+.pe-coverage-brand.pe-coverage-badge{display:grid;min-height:0;padding:0;background:transparent;border:0;border-radius:clamp(8px,2vw,18px);text-decoration:none;transition:transform .2s ease,filter .2s ease}
+.pe-coverage-brand.pe-coverage-badge img{display:block;width:100%;max-width:320px;height:auto}
+.pe-coverage-badge:focus-visible{outline:2px solid var(--axis,#39e1ef);outline-offset:5px}
+@media(hover:hover) and (pointer:fine){.pe-coverage-badge:hover{transform:translateY(-2px);filter:drop-shadow(0 3px 8px rgba(255,140,26,.28))}}
+@media(max-width:620px){.pe-coverage-brand.pe-coverage-badge img{max-width:320px}}
+@media(prefers-reduced-motion:reduce){.pe-coverage-brand.pe-coverage-badge{transition:none}.pe-coverage-badge:hover{transform:none}}
