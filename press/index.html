@@ -71,6 +71,20 @@
   @media (max-width:820px){.cols{grid-template-columns:1fr} .shots,.logos{grid-template-columns:1fr 1fr}}
   @media (max-width:520px){.top nav > a{display:none} .shots,.logos{grid-template-columns:1fr} .btn-ghost{margin:.6rem 0 0}}
   @media (prefers-reduced-motion:reduce){.shots img{transition:none}}
+
+  .press-actions{display:flex;flex-wrap:wrap;gap:.65rem;align-items:center}
+  .press-actions .btn-ghost{margin:0}
+  .press-download-note{color:var(--dust);font-size:.92rem;margin:.75rem 0 1.15rem}
+  .dossier-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.8rem;max-width:760px}
+  .dossier-link{display:flex;align-items:center;gap:.85rem;padding:1rem 1.15rem;background:var(--hull);border:1px solid var(--line);border-radius:4px;text-decoration:none;color:var(--star);min-width:0}
+  .dossier-link:hover,.art-grid a:hover{border-color:var(--axis)}
+  .dossier-link .file-type{font-family:var(--display);font-size:.75rem;color:var(--ember);border:1px solid var(--line);padding:.45rem;border-radius:3px;flex-shrink:0}
+  .dossier-link strong,.dossier-link small{display:block}.dossier-link small{color:var(--dust);font-size:.85rem}.dossier-link .arrow{margin-left:auto;color:var(--axis)}
+  .art-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:.8rem}
+  .art-grid a{display:flex;flex-direction:column;justify-content:space-between;overflow:hidden;border:1px solid var(--line);border-radius:4px;background:var(--hull);text-decoration:none;color:var(--star)}
+  .art-grid img{width:100%;height:auto;aspect-ratio:16/10;object-fit:contain;background:var(--abyss)}
+  .art-grid span{padding:.75rem;font-size:.9rem}
+  @media(max-width:650px){.dossier-grid,.art-grid{grid-template-columns:1fr}.press-actions .btn{text-align:center;width:100%}}
 </style>
 <link rel="stylesheet" href="/assets/pe-coverage.css?v=20261213">
 
@@ -151,7 +165,12 @@
     <p class="kicker">Press kit</p>
     <h1>AITHERAXIS: KATABASIS</h1>
     <p class="lead">A sci-fi shoot 'em up where the battlefield itself shifts. Fly through 10 stages that switch between side-scrolling, top-down and 3D, face multi-phase bosses, evolve your ship and uncover LYRA's story. Plus SQUADRON: local split-screen dogfights for up to 4 players.</p>
-    <a class="btn btn-primary" href="/press/assets/AITHERAXIS_KATABASIS_PressKit.zip" download>Download full press kit (ZIP, 10 MB)</a><a class="btn btn-ghost" href="mailto:diego.ceballos.dev@pestudio.eu">Press contact</a>
+    <div class="press-actions"><a class="btn btn-primary" href="/press/assets/AITHERAXIS_KATABASIS_PressKit.zip?v=20261216" download="AITHERAXIS_KATABASIS_PRESS_KIT_2026.zip">Download full press kit (ZIP, 27.3 MB)</a><a class="btn btn-ghost" href="mailto:diego.ceballos.dev@pestudio.eu">Press contact</a></div>
+    <p class="press-download-note">Spanish and English · Dossiers, fact sheets, press releases, logos, artwork and screenshots.</p>
+    <div class="dossier-grid" aria-label="Press dossiers">
+      <a class="dossier-link" href="/press/assets/AITHERAXIS_KATABASIS_Dossier_EN.pdf" download hreflang="en"><span class="file-type" aria-hidden="true">PDF</span><span><strong>English dossier</strong><small>3 pages · 2.8 MB</small></span><span class="arrow" aria-hidden="true">↓</span></a>
+      <a class="dossier-link" href="/press/assets/AITHERAXIS_KATABASIS_Dossier_ES.pdf" download hreflang="es"><span class="file-type" aria-hidden="true">PDF</span><span><strong>Spanish dossier</strong><small>3 pages · 2.8 MB</small></span><span class="arrow" aria-hidden="true">↓</span></a>
+    </div>
     <img class="keyart" src="/press/assets/keyart-1232x706.png" width="1232" height="706" alt="AITHERAXIS: KATABASIS key art: the game logo over the quantum tunnel">
   </header>
 
@@ -212,6 +231,18 @@
         <a href="/press/assets/comic.jpg" download><img src="/press/assets/comic.jpg" width="1600" height="900" loading="lazy" alt="A comic page from the story"></a>
       </div>
       <p class="note">Click a screenshot to download it. All screenshots are included in the full press kit.</p>
+    </div>
+  </section>
+
+  <section id="artwork">
+    <div class="wrap">
+      <h2>Promotional artwork</h2>
+      <div class="art-grid">
+        <a href="/press/assets/AITHERAXIS_Key_Art_16x9.webp" download><img src="/press/assets/AITHERAXIS_Key_Art_16x9.webp" width="1672" height="941" loading="lazy" alt="AITHERAXIS: KATABASIS – landscape key art"><span>AITHERAXIS: KATABASIS – landscape key art ↓</span></a>
+        <a href="/press/assets/SQUADRON_Key_Art_16x9.webp" download><img src="/press/assets/SQUADRON_Key_Art_16x9.webp" width="1672" height="941" loading="lazy" alt="SQUADRON – promotional artwork"><span>SQUADRON – promotional artwork ↓</span></a>
+        <a href="/press/assets/AITHERAXIS_Key_Art_Vertical.webp" download><img src="/press/assets/AITHERAXIS_Key_Art_Vertical.webp" width="1086" height="1448" loading="lazy" alt="AITHERAXIS: KATABASIS – portrait key art"><span>AITHERAXIS: KATABASIS – portrait key art ↓</span></a>
+      </div>
+      <p class="note">Promotional illustrations, not gameplay screenshots. Additional assets are included in the full press kit.</p>
     </div>
   </section>
 
