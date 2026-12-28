@@ -1,0 +1,30 @@
+/* PE Studio – public showcases and event news. */
+.pe-events{scroll-margin-top:2rem;padding-block:clamp(3.75rem,7vw,6rem)}
+.pe-events h2{margin-bottom:1.45rem}
+.pe-event{overflow:hidden;background:var(--hull,#10142b);border:1px solid rgba(57,225,239,.28);border-radius:8px}
+.pe-event-lead{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);align-items:start;gap:clamp(1rem,3vw,2.4rem);padding:clamp(1.05rem,3vw,2.25rem)}
+.pe-event-lead figure,.pe-event-gallery figure{margin:0;min-width:0}
+.pe-event-lead img{width:100%;height:auto;aspect-ratio:16/9;object-fit:contain;background:var(--abyss,#080a17);border:1px solid rgba(151,163,191,.2);border-radius:5px}
+.pe-event-date{font-size:.85rem;line-height:1.45;font-weight:600;color:var(--axis,#39e1ef);margin:0 0 .7rem}
+.pe-event-content{min-width:0}
+.pe-event-content h3{font-size:clamp(1.2rem,2.35vw,1.75rem);line-height:1.32;margin:0 0 .85rem;overflow-wrap:anywhere}
+.pe-event-content p:not(.pe-event-date){color:var(--dust,#97a3bf);font-size:1rem;line-height:1.55;margin:0 0 .85rem}
+.pe-event-links{display:flex;flex-wrap:wrap;gap:.55rem;margin-top:1.05rem}
+.pe-event-links a{display:inline-flex;align-items:center;gap:.4rem;padding:.6rem .8rem;border:1px solid rgba(57,225,239,.5);border-radius:4px;color:var(--axis,#39e1ef);font-size:.88rem;font-weight:600;line-height:1.35;text-decoration:none;overflow-wrap:anywhere}
+.pe-event-links a:hover{color:var(--abyss,#080a17);background:var(--axis,#39e1ef)}
+.pe-event-gallery{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(.65rem,1.5vw,1.15rem);padding:0 clamp(1.05rem,3vw,2.25rem) 1.15rem}
+.pe-event-gallery a{display:block;min-width:0;border:1px solid rgba(151,163,191,.22);border-radius:5px;overflow:hidden;background:var(--abyss,#080a17)}
+.pe-event-gallery a:hover{border-color:var(--axis,#39e1ef)}
+.pe-event-gallery img{width:100%;aspect-ratio:4/3;object-fit:cover;height:auto}
+.pe-event-credit{max-width:none;color:var(--dust,#97a3bf);font-size:.78rem;line-height:1.45;margin:0;padding:0 clamp(1.05rem,3vw,2.25rem) clamp(1.05rem,3vw,1.8rem)}
+/* All eight localized homepages get a new nav item without overflowing the header. */
+@media(min-width:521px){
+  .top .wrap{gap:.65rem;flex-wrap:wrap}
+  .top nav{min-width:0;flex-wrap:wrap;gap:.65rem clamp(.8rem,1.1vw,1.25rem)}
+  .top nav a.pe-event-nav{white-space:nowrap}
+}
+@media(max-width:850px){
+  .pe-event-lead{grid-template-columns:minmax(0,1fr)}
+  .pe-event-gallery{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media(max-width:360px){.pe-event-gallery{grid-template-columns:minmax(0,1fr)}}
