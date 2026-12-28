@@ -229,6 +229,13 @@
   .mail{display:inline-block;margin-top:1rem;font-family:var(--display);font-weight:700;font-size:clamp(1rem,3.2vw,1.9rem);
     color:var(--axis);text-decoration:none;border-bottom:2px solid rgba(57,225,239,.35);padding-bottom:.2rem;word-break:break-all}
   .mail:hover{border-bottom-color:var(--axis)}
+  .pe-social{margin-top:2rem;text-align:center}
+  .pe-social .pe-social-label{margin:0 auto .65rem;font-weight:600;color:var(--starlight)}
+  .pe-social-links{display:flex;flex-wrap:wrap;justify-content:center;gap:.7rem}
+  .pe-social-links a{display:inline-flex;align-items:center;justify-content:center;gap:.6rem;min-height:44px;padding:.65rem 1.15rem;border:1px solid rgba(151,163,191,.45);border-radius:8px;background:rgba(151,163,191,.06);color:var(--starlight);font-size:1rem;font-weight:600;text-decoration:none}
+  .pe-social-links a:hover,.pe-social-links a:focus-visible{border-color:var(--axis);color:var(--axis);background:rgba(57,225,239,.08)}
+  .pe-social-links a:focus-visible{outline:2px solid var(--axis);outline-offset:3px}
+  .pe-social-links svg{width:20px;height:20px;flex:none}
   footer{border-top:1px solid rgba(151,163,191,.18);padding-block:2rem;color:var(--dust);font-size:.9rem}
   footer .wrap{display:flex;flex-wrap:wrap;gap:1rem;justify-content:space-between;align-items:center}
   footer p{margin:0}
@@ -281,7 +288,8 @@
       "url": "https://pestudio.eu/",
       "logo": "https://pestudio.eu/assets/icon-512.png",
       "sameAs": [
-        "https://www.youtube.com/channel/UCOwWNNJ8mhLyxfcfFckn04A"
+        "https://www.youtube.com/channel/UCOwWNNJ8mhLyxfcfFckn04A",
+        "https://www.instagram.com/pestudio.eu/"
       ]
     },
     {
@@ -635,6 +643,13 @@
       <h2 id="contact-title">Nous contacter</h2>
       <p>Constructeurs de consoles, éditeurs et presse : n'hésitez pas à nous écrire.</p>
       <a class="mail" href="mailto:diego.ceballos.dev@pestudio.eu">diego.ceballos.dev@pestudio.eu</a>
+      <div class="pe-social">
+        <p class="pe-social-label" id="pe-social-label">Suivez PE Studio</p>
+        <nav class="pe-social-links" aria-labelledby="pe-social-label">
+          <a href="https://www.instagram.com/pestudio.eu/" target="_blank" rel="noopener noreferrer" aria-label="PE Studio sur Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true" focusable="false"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg>Instagram</a>
+          <a href="https://www.youtube.com/channel/UCOwWNNJ8mhLyxfcfFckn04A" target="_blank" rel="noopener noreferrer" aria-label="PE Studio sur YouTube"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="2" y="5" width="20" height="14" rx="4"/><path d="m10 9 5 3-5 3z" fill="currentColor" stroke="none"/></svg>YouTube</a>
+        </nav>
+      </div>
     </div>
   </section>
 </main>
@@ -643,7 +658,7 @@
   <div class="wrap">
     <div class="foot-brand"><img src="/assets/pestudio-monogram-white.svg" width="685" height="444" alt="" aria-hidden="true"><p>© 2026 PE Studio · Diego Ceballos · Spain</p></div>
     <p>AITHERAXIS: KATABASIS est en développement. Les images et vidéos ne sont pas définitives.</p>
-    <p class="foot-links"><a href="#newsletter">Rejoignez la mission</a> · <a href="#events">Événements</a> · <a href="#press">Presse</a> · <a href="/press/">Kit presse</a> · <a href="https://www.youtube.com/channel/UCOwWNNJ8mhLyxfcfFckn04A" target="_blank" rel="noopener">YouTube</a> · <a href="/sheep-or-lead/">Sheep or Lead</a> · <a href="/sheep-or-lead/privacy/">Politique de confidentialité de Sheep or Lead</a></p>
+    <p class="foot-links"><a href="#newsletter">Rejoignez la mission</a> · <a href="#events">Événements</a> · <a href="#press">Presse</a> · <a href="/press/">Kit presse</a> · <a href="https://www.youtube.com/channel/UCOwWNNJ8mhLyxfcfFckn04A" target="_blank" rel="noopener">YouTube</a> · <a href="https://www.instagram.com/pestudio.eu/" target="_blank" rel="noopener noreferrer" aria-label="PE Studio sur Instagram">Instagram</a> · <a href="/sheep-or-lead/">Sheep or Lead</a> · <a href="/sheep-or-lead/privacy/">Politique de confidentialité de Sheep or Lead</a></p>
       <p class="pe-privacy-links"><a href="/privacy/fr/">Confidentialité et cookies du site</a> · <button type="button" class="pe-cookie-settings" data-pe-cookie-settings hidden>Paramètres des cookies</button></p>
 </div>
 </footer>
